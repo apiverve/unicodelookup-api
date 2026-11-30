@@ -17,7 +17,7 @@ namespace APIVerve.API.UnicodeCharacterLookup
         public string Character { get; set; }
 
         /// <summary>
-        /// The Unicode codepoint in hex (e.g., '1F44B' or 'U+1F44B'). Supply either character or codepoint.
+        /// The Unicode codepoint in hex (e.g., '1F44B', 'U+1F44B' or '0x1F44B'); HTML entities (&#x1F44B; or &#128075;) and JS/JSON escapes (\u{1F44B}, \uD83D\uDC4B) are accepted too. Supply either character or codepoint.
         /// </summary>
         [JsonProperty("codepoint")]
         public string Codepoint { get; set; }
