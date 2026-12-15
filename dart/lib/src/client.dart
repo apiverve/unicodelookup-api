@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/unicodelookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [character] - The Unicode character to lookup. Supply either character or codepoint.
-/// * [codepoint] - The Unicode codepoint in hex (e.g., '1F44B', 'U+1F44B' or '0x1F44B'); HTML entities (&#x1F44B; or &#128075;) and JS/JSON escapes (\u{1F44B}, \uD83D\uDC4B) are accepted too. Supply either character or codepoint.
+/// * [character] - The Unicode character to lookup. Whitespace characters such as a no-break space or a tab are looked up as sent. Supply either character or codepoint.
+/// * [codepoint] - The Unicode codepoint in hex (e.g., '1F44B', 'U+1F44B' or '0x1F44B'); HTML entities (&#x1F44B; or &#128075;) and JS/JSON escapes (\u{1F44B}, \uD83D\uDC4B) are accepted too, as is a decimal code point too large to be hex (128075). Supply either character or codepoint.
 class UnicodelookupClient {
   final String apiKey;
   final String baseUrl;

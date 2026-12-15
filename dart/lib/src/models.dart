@@ -62,7 +62,12 @@ class UnicodelookupData {
   String? hex;
   String? utf16;
   String? category;
-  dynamic name;
+  String? name;
+  String? unicodeName;
+  String? cldrName;
+  String? generalCategory;
+  String? block;
+  String? utf8;
 
   UnicodelookupData({
     this.character,
@@ -72,6 +77,11 @@ class UnicodelookupData {
     this.utf16,
     this.category,
     this.name,
+    this.unicodeName,
+    this.cldrName,
+    this.generalCategory,
+    this.block,
+    this.utf8,
   });
 
   factory UnicodelookupData.fromJson(Map<String, dynamic> json) => UnicodelookupData(
@@ -82,6 +92,11 @@ class UnicodelookupData {
       utf16: json['utf16'],
       category: json['category'],
       name: json['name'],
+      unicodeName: json['unicodeName'],
+      cldrName: json['cldrName'],
+      generalCategory: json['generalCategory'],
+      block: json['block'],
+      utf8: json['utf8'],
     );
 }
 
