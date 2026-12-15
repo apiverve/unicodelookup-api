@@ -72,13 +72,18 @@ $client = new Client(
   "status": "ok",
   "error": null,
   "data": {
-    "character": "�",
-    "codepoint": "U+D83D",
-    "decimal": 55357,
-    "hex": "D83D",
-    "utf16": "\\uD83D",
-    "category": "Control",
-    "name": null
+    "character": "👋",
+    "codepoint": "U+1F44B",
+    "decimal": 128075,
+    "hex": "1F44B",
+    "utf16": "\\uD83D\\uDC4B",
+    "category": "Emoji",
+    "name": "waving hand",
+    "unicodeName": "WAVING HAND SIGN",
+    "cldrName": "waving hand",
+    "generalCategory": "So",
+    "block": "Miscellaneous Symbols and Pictographs",
+    "utf8": "F0 9F 91 8B"
   }
 }
 ```
