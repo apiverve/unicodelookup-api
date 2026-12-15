@@ -51,7 +51,22 @@ namespace APIVerve.API.UnicodeCharacterLookup
         public string Category { get; set; }
 
         [JsonProperty("name")]
-        public object Name { get; set; }
+        public string Name { get; set; }
+
+        [JsonProperty("unicodeName")]
+        public string UnicodeName { get; set; }
+
+        [JsonProperty("cldrName")]
+        public string CldrName { get; set; }
+
+        [JsonProperty("generalCategory")]
+        public string GeneralCategory { get; set; }
+
+        [JsonProperty("block")]
+        public string Block { get; set; }
+
+        [JsonProperty("utf8")]
+        public string Utf8 { get; set; }
     }
 
     public partial class Premium
