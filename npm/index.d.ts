@@ -25,13 +25,18 @@ declare module '@apiverve/unicodelookup' {
 
 
   interface UnicodeCharacterLookupData {
-      character: null | string;
-      codepoint: null | string;
-      decimal:   number | null;
-      hex:       null | string;
-      utf16:     null | string;
-      category:  null | string;
-      name:      null;
+      character:       null | string;
+      codepoint:       null | string;
+      decimal:         number | null;
+      hex:             null | string;
+      utf16:           null | string;
+      category:        null | string;
+      name:            null | string;
+      unicodeName:     null | string;
+      cldrName:        null | string;
+      generalCategory: null | string;
+      block:           null | string;
+      utf8:            null | string;
   }
 
   export default class unicodelookupWrapper {
