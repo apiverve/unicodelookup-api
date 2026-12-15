@@ -4,6 +4,6 @@ require_relative "apiverve_unicodelookup/client"
 
 module APIVerve
   module Unicodelookup
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
